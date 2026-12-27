@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --dk-cream: #fffdf2;
+    --dk-royal: #0a3d91;
+    --dk-sky: #1fb6ff;
+    --dk-gold: #ffd426;
+    --dk-almond: #f28c28;
+    --dk-mint: #18b87a;
+    --dk-cocoa: #2e1a0f;
+    --dk-berry: #e03a2f;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Fredoka', system-ui, sans-serif;
+  }
+
+  .font-urdu {
+    font-family: 'Noto Nastaliq Urdu', serif;
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-14px) rotate(2deg);
+  }
+}
+
+@keyframes floatReverse {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(12px) rotate(-3deg);
+  }
+}
+
+@keyframes wobbleSpin {
+  0%, 100% {
+    transform: rotate(-4deg) scale(1);
+  }
+  50% {
+    transform: rotate(4deg) scale(1.05);
+  }
+}
+
+@keyframes milkWave {
+  0%, 100% {
+    transform: translateX(0) translateY(0);
+  }
+  50% {
+    transform: translateX(-18px) translateY(6px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: floatReverse 5.2s ease-in-out infinite;
+}
+
+.animate-wobble {
+  animation: wobbleSpin 3.6s ease-in-out infinite;
+}
+
+.animate-milk-wave {
+  animation: milkWave 6s ease-in-out infinite;
+}
+
+/* Starburst jagged badge */
+.starburst {
+  clip-path: polygon(
+    50% 0%, 61% 12%, 75% 4%, 79% 19%, 94% 16%, 91% 31%, 100% 42%, 90% 53%,
+    98% 66%, 84% 72%, 87% 87%, 72% 86%, 68% 100%, 55% 91%, 44% 100%, 35% 89%,
+    20% 95%, 19% 80%, 4% 78%, 11% 63%, 0% 52%, 12% 41%, 4% 27%, 19% 24%,
+    18% 9%, 33% 14%, 40% 1%
+  );
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fffdf2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0a3d91;
+  border-radius: 9999px;
+  border: 2px solid #fffdf2;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1758c7;
+}
